@@ -1,0 +1,14 @@
+spring:
+  application:
+    name: rocketmq-producer
+
+server:
+  port: 9113  # 生产端端口
+
+rocketmq:
+  name-server: 127.0.0.1:9876  # RocketMQ命名服务器地址
+  producer:
+    group: demo-producer-group
+    send-message-timeout: 3000
+    retry-times-when-send-failed: 2
+    retry-times-when-send-async-failed: 2

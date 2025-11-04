@@ -1,0 +1,9 @@
+spring:
+  application:
+    name: rocketmq-consumer
+
+server:
+  port: 8086  # 消费端端口，与生产端不同
+
+rocketmq:
+  name-server: 127.0.0.1:9876  # RocketMQ命名服务器地址，与生产端一致
